@@ -1,29 +1,29 @@
 {
- "baked_at": "2026-12-16T00:29:35Z",
+ "baked_at": "2026-12-16T12:30:42Z",
  "servers": {
   "11101": {
-   "items": 979,
+   "items": 982,
    "history": 0,
    "has_sales": false
   },
   "11102": {
-   "items": 995,
-   "history": 255,
+   "items": 999,
+   "history": 256,
    "has_sales": false
   },
   "11304": {
-   "items": 1028,
+   "items": 1033,
    "history": 0,
    "has_sales": true
   },
   "12101": {
-   "items": 1027,
+   "items": 1036,
    "history": 0,
    "has_sales": false
   },
   "12302": {
-   "items": 1023,
-   "history": 260,
+   "items": 1030,
+   "history": 263,
    "has_sales": false
   }
  }
